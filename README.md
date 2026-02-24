@@ -65,4 +65,6 @@ pnpm run lint
 
 ## Demo Video
 
-<video controls src="video.mp4" title="Title"></video>
+
+https://github.com/user-attachments/assets/531187ff-6262-49e0-a516-59cd5b50b386
+
