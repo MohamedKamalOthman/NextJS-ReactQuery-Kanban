@@ -1,0 +1,312 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "API integration",
+      "description": "Connect frontend to REST API endpoints",
+      "column": "review",
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "title": "Unit tests",
+      "description": "Write tests for utility functions and hooks",
+      "column": "in_progress",
+      "priority": "low"
+    },
+    {
+      "id": "3",
+      "title": "Performance audit",
+      "description": "Lighthouse scores and bundle analysis",
+      "column": "review",
+      "priority": "low"
+    },
+    {
+      "id": "4",
+      "title": "Notification system",
+      "description": "Toast notifications and in-app alerts",
+      "column": "in_progress",
+      "priority": "medium"
+    },
+    {
+      "id": "5",
+      "title": "User settings page",
+      "description": "Profile editing, preferences, and account management",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "6",
+      "title": "Authentication flow",
+      "description": "Implement login, signup, and password reset screens",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "7",
+      "title": "File upload component",
+      "description": "Drag and drop file upload with preview",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "9",
+      "title": "Dashboard layout",
+      "description": "Build responsive sidebar and main content area",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "10",
+      "title": "Design system tokens",
+      "description": "Set up color palette, typography, and spacing scales",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "12",
+      "title": "Accessibility audit",
+      "description": "Ensure compliance with WCAG guidelines",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "13",
+      "title": "Real-time updates",
+      "description": "Implement WebSocket connection for live data",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "14",
+      "title": "Internationalization",
+      "description": "Add support for multiple languages and locales",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "15",
+      "title": "Analytics integration",
+      "description": "Set up Google Analytics and custom event tracking",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "16",
+      "title": "Dark mode theme",
+      "description": "Implement theme switching and persistent preferences",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "17",
+      "title": "Search functionality",
+      "description": "Add global search with filters and pagination",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "18",
+      "title": "Email notifications",
+      "description": "Send task updates and reminders via email",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "19",
+      "title": "Task templates",
+      "description": "Create reusable task templates for recurring workflows",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "20",
+      "title": "Bulk editing",
+      "description": "Select and edit multiple tasks at once",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "21",
+      "title": "Task dependencies",
+      "description": "Define relationships between tasks and blocking logic",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "22",
+      "title": "Calendar view",
+      "description": "Display tasks in calendar format with due dates",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "23",
+      "title": "Undo/redo functionality",
+      "description": "Implement action history with undo and redo operations",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "24",
+      "title": "Team collaboration",
+      "description": "Add comments, mentions, and activity timeline",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "25",
+      "title": "Export/import tasks",
+      "description": "Support CSV, JSON, and other format exports",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "26",
+      "title": "Keyboard shortcuts",
+      "description": "Add quick navigation and action shortcuts",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "27",
+      "title": "Advanced filtering",
+      "description": "Create custom filters by multiple criteria",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "28",
+      "title": "Task history",
+      "description": "Track changes and view task revision history",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "29",
+      "title": "Mobile app",
+      "description": "Develop native mobile application using React Native",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "30",
+      "title": "Recurring tasks",
+      "description": "Support daily, weekly, and monthly task recurrence",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "31",
+      "title": "Webhook integrations",
+      "description": "Set up webhooks for third-party service integrations",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "32",
+      "title": "Time tracking",
+      "description": "Add time estimation and actual time spent tracking",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "33",
+      "title": "Notification preferences",
+      "description": "Let users customize notification frequency and channels",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "34",
+      "title": "Data migration",
+      "description": "Migrate legacy data from old system",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "35",
+      "title": "Rate limiting",
+      "description": "Implement API rate limiting and throttling",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "36",
+      "title": "Multi-tenant support",
+      "description": "Enable support for multiple organizations",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "37",
+      "title": "Cache optimization",
+      "description": "Implement caching strategies for improved performance",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "38",
+      "title": "Custom fields",
+      "description": "Allow users to create custom task fields",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "39",
+      "title": "Backup and recovery",
+      "description": "Implement automated backup and disaster recovery",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "40",
+      "title": "OAuth integration",
+      "description": "Support GitHub, Google, and Microsoft OAuth providers",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "41",
+      "title": "Drag and drop reordering",
+      "description": "Drag tasks between columns and reorder within columns",
+      "column": "backlog",
+      "priority": "high"
+    },
+    {
+      "id": "42",
+      "title": "Status reports",
+      "description": "Generate automated status reports and metrics",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "43",
+      "title": "Sub-tasks support",
+      "description": "Create hierarchical task structures with subtasks",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "id": "44",
+      "title": "Database optimization",
+      "description": "Index optimization and query performance tuning",
+      "column": "backlog",
+      "priority": "low"
+    },
+    {
+      "id": "45",
+      "title": "API documentation",
+      "description": "Create comprehensive API documentation with examples",
+      "column": "backlog",
+      "priority": "medium"
+    },
+    {
+      "title": "Some Added Task",
+      "description": "Description",
+      "column": "done",
+      "priority": "low",
+      "id": "3r7CYwt"
+    }
+  ]
+}
